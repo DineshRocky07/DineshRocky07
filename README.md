@@ -1,87 +1,218 @@
-<h1 align="center">Hi 👋, I'm Dinesh T</h1>
-<h3 align="center">AI / GenAI Engineer | Python • LLM/RAG • Automation • Cloud</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=210&section=header&text=Dinesh%20T&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%2F%20GenAI%20Engineer%20%E2%80%A2%20LLMs%20%26%20RAG%20%E2%80%A2%20Autonomous%20Agents%20%E2%80%A2%20Cloud%20Automation&descAlignY=58&descAlign=50" width="100%"/>
 
-<p align="center">
-  📍 Chennai, India &nbsp;|&nbsp;
-  📧 dineshofficialkd@gmail.com &nbsp;|&nbsp;
-  🔗 <a href="https://www.linkedin.com/in/dineshofficial07/">LinkedIn</a>
-</p>
+  <p align="center">
+    <a href="https://www.linkedin.com/in/dineshofficial07/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+    <a href="mailto:dineshofficialkd@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-4285F4?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location"/>
+    <img src="https://komarev.com/ghpvc/?username=DineshRocky07&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
+  </p>
 
----
-
-### 🚀 About Me
-
-- 🔭 Currently working as **Graduate Trainee at VALEO**, building automation pipelines, monitoring platforms, and internal tooling
-- 🌱 Hands-on with **Generative AI & LLM application development** — RAG, LangChain, LangGraph, MCP, Google GenAI, embeddings, and vector search
-- 💡 I like converting manual, repetitive workflows into automated, production-grade pipelines
-- 🎓 BSc Computer Science, Jeppiaar College of Arts and Science
-- 💬 Ask me about Python automation, RAG pipelines, FastAPI, or GCP/BigQuery
-- ⚡ Fun fact: I turned a multi-hour weekly manual process into a pipeline that runs end-to-end with zero manual intervention
+  <p align="center">
+    <strong>Building robust RAG architectures, autonomous AI agents, and enterprise-grade automation pipelines.</strong>
+  </p>
+</div>
 
 ---
 
-### 🛠️ Tech Stack
+### 👨‍💻 Executive Summary
 
-**Languages**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Scala](https://img.shields.io/badge/-Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+Automation-focused **AI & GenAI Engineer** with **1.7+ years of production experience** delivering high-reliability Python automation, cloud data pipelines, real-time monitoring platforms, and intelligent developer tooling.
 
-**AI / GenAI**
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square)
-![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square)
-![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square)
-![RAG](https://img.shields.io/badge/-RAG-6E56CF?style=flat-square)
-![MCP](https://img.shields.io/badge/-MCP-4B5563?style=flat-square)
-
-**Backend & APIs**
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-SpringBoot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Cloud & Data**
-![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![BigQuery](https://img.shields.io/badge/-BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Tools**
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+- 🏢 **Current Role**: **Graduate Trainee at VALEO**, scaling production automation, failure detection engines, and AI internal tools.
+- ⚡ **Proven Impact**: Automated multi-hour weekly workflows into zero-touch pipelines, cutting execution times by up to **50%**.
+- 🧠 **GenAI Specialization**: End-to-end **RAG pipelines**, **Agentic workflows** (LangChain, LangGraph, Model Context Protocol), vector databases (**Pinecone**), and **Google Gemini / Ollama** orchestration.
+- 🌐 **Backend & Cloud**: High-performance **FastAPI** microservices, **GCP (BigQuery)** data pipelines, and responsive **Streamlit** applications.
 
 ---
 
-### 📌 Featured Projects
+### 🏗️ Production RAG & AI Agent Architecture
 
-**🔹 [SmartPDF-MCP](https://github.com/DineshRocky07/SmartPDF-MCP)** — AI Document Extraction Tool
-Enterprise-oriented document extraction tool built with FastAPI, PyMuPDF, and Google GenAI SDK to convert unstructured PDFs into structured JSON. Integrates local processing with Ollama + LangChain for automated model orchestration.
-`Python` `FastAPI` `PyMuPDF` `Google GenAI SDK` `LangChain` `Ollama` `MCP`
+Here is the design blueprint I employ to build scalable, low-latency, and grounded Retrieval-Augmented Generation systems:
 
-**🔹 AI-Powered Legal Assistant** — RAG Application
-A Retrieval-Augmented Generation pipeline answering questions on the Bharatiya Nyaya Sanhita (BNS) 2023. Chunked and embedded the legal text with Gemini Embeddings, indexed in Pinecone, served through a FastAPI backend with a Streamlit frontend and cited source references.
-`Python` `FastAPI` `Streamlit` `Gemini 2.5 Flash` `LangChain` `Pinecone` `RAG`
+```mermaid
+flowchart LR
+    subgraph INGEST["📥 Document Ingestion & Parsing"]
+        A["📄 Raw Unstructured Data<br/>(BNS 2023 / PDFs / Logs)"] --> B["⚙️ PyMuPDF Extraction & Cleaning"]
+        B --> C["✂️ Semantic Chunking Engine"]
+    end
 
-**🔹 [LangChain--Agentic-AI](https://github.com/DineshRocky07/LangChain--Agentic-AI)** — Agentic AI experiments with LangChain (RAG fundamentals)
-`Python` `LangChain`
+    subgraph VECTOR["🧠 Embedding & Vector Store"]
+        C --> D["⚡ Gemini Embeddings / Ollama"]
+        D --> E[("🗄️ Pinecone Vector Database<br/>(HNSW Indexing)")]
+    end
 
-**🔹 [Auto-Analysis-Log](https://github.com/DineshRocky07/Auto-Analysis-Log)** — One-click dashboard using Generative AI to instantly visualize and analyze CSV datasets with interactive Plotly charts
-`Python` `Generative AI` `Plotly`
+    subgraph RETRIEVAL["🔍 Grounded Retrieval Pipeline"]
+        Q["👤 User Query"] --> R["🔎 Hybrid Semantic Search"]
+        E -.-> R
+        R --> S["📋 Context Reranker & Source Citations"]
+    end
+
+    subgraph SERVING["🚀 Orchestration & Serving"]
+        S --> T["🧩 LangChain / LangGraph / MCP"]
+        T --> LLM["✨ Google Gemini 2.5 Flash / Local LLM"]
+        LLM --> API["⚡ FastAPI Microservice"]
+        API --> UI["💻 Streamlit Frontend & Telemetry"]
+    end
+
+    classDef stage fill:#1e1e2e,stroke:#89b4fa,stroke-width:2px,color:#cdd6f4;
+    classDef nodeStyle fill:#313244,stroke:#cba6f7,stroke-width:1px,color:#f5e0dc;
+    class INGEST,VECTOR,RETRIEVAL,SERVING stage;
+```
 
 ---
 
-### 💼 Experience
+### 🌟 Featured Projects
 
-**Graduate Trainee — VALEO** *(Oct 2025 – Present)*
-Building automation pipelines, real-time monitoring portals, and prototyping AI-powered internal tooling using LLM orchestration and RAG.
-
-**R&D Intern — VALEO** *(Mar 2025 – Oct 2025)*
-Automated R&D workflows with PowerShell/Linux scripting, built dashboards with Looker Studio and BigQuery.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏛️ <a href="https://github.com/DineshRocky07/Rag_CHATBOT">Rag_CHATBOT — Legal AI Assistant</a></h3>
+      <p>A production-ready Retrieval-Augmented Generation pipeline answering questions on the <strong>Bharatiya Nyaya Sanhita (BNS) 2023</strong> using verified legal passages as grounding context.</p>
+      <ul>
+        <li>Chunked & embedded legal corpus using <strong>Gemini Embeddings</strong>.</li>
+        <li>Indexed vectors in <strong>Pinecone</strong> with semantic similarity search.</li>
+        <li>Served via <strong>FastAPI</strong> with interactive <strong>Streamlit</strong> frontend & cited legal sources to eliminate hallucinations.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Gemini%202.5%20Flash-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
+        <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📄 <a href="https://github.com/DineshRocky07/SmartPDF-MCP">SmartPDF-MCP — Document AI Extraction</a></h3>
+      <p>Enterprise-oriented document intelligence tool converting unstructured PDFs into structured, schema-validated JSON data.</p>
+      <ul>
+        <li>High-throughput extraction via <strong>PyMuPDF</strong> and <strong>Google GenAI SDK</strong>.</li>
+        <li>Integrates <strong>Model Context Protocol (MCP)</strong> for seamless tool invocation across AI agents.</li>
+        <li>Supports local and cloud model orchestration with <strong>Ollama</strong> and <strong>LangChain</strong>.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/MCP-4B5563?style=flat-square" />
+        <img src="https://img.shields.io/badge/Google%20GenAI-4285F4?style=flat-square&logo=google&logoColor=white" />
+        <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://github.com/DineshRocky07/LangChain--Agentic-AI">LangChain — Agentic AI Workflows</a></h3>
+      <p>Autonomous AI agent experiments focusing on goal-directed multi-step reasoning, dynamic tool binding, and memory management.</p>
+      <ul>
+        <li>Implemented autonomous decision graphs using <strong>LangChain</strong> & <strong>LangGraph</strong>.</li>
+        <li>Integrated self-correcting prompt chains and structured response parsers.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" />
+        <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" />
+        <img src="https://img.shields.io/badge/Agentic%20AI-6E56CF?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/DineshRocky07/Auto-Analysis-Log">Auto-Analysis-Log — GenAI Analytics</a></h3>
+      <p>Automated data visualization and exploratory analysis engine generating instant interactive dashboards from raw CSV datasets.</p>
+      <ul>
+        <li>Powered by Generative AI for automated trend synthesis and anomaly spotting.</li>
+        <li>Generates dynamic, interactive <strong>Plotly</strong> visual reports in a single click.</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+        <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+        <img src="https://img.shields.io/badge/GenAI-8E75B2?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DineshRocky07&show_icons=true&theme=default&hide_border=true" alt="Dinesh's GitHub Stats"/>
-</p>
+### 🛠️ Technical Arsenal
+
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Generative AI & LLMs** | `LangChain` `LangGraph` `Model Context Protocol (MCP)` `Google GenAI SDK` `Gemini 2.5 Flash` `Ollama` `Pinecone` `Vector Embeddings` `Semantic Search` `RAG Pipelines` |
+| **Programming Languages** | `Python` `Java` `Scala` `SQL` `Bash` `PowerShell` |
+| **Backend & Web Services**| `FastAPI` `REST APIs` `OpenAPI / Swagger` `Streamlit` `Spring Boot` `MySQL` |
+| **Cloud & Data Pipelines** | `Google Cloud Platform (GCP)` `BigQuery` `Looker Studio` `Google Apps Script` `Pandas` |
+| **DevOps & Infrastructure**| `Linux (Debian/Ubuntu)` `Git & GitHub` `CI/CD Fundamentals` `DOORS` |
+
+<br/>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white" alt="Pinecone" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP" />
+  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</div>
+
+---
+
+### 💼 Engineering Experience & Impact
+
+#### 🔹 **Graduate Trainee** — [VALEO](https://www.valeo.com) *(Oct 2025 – Present)*
+- ⚡ **Process Optimization**: Converted repetitive manual reporting workflows into Python automated pipelines, slashing execution time by **up to 50%**.
+- 🔄 **End-to-End Automation**: Re-engineered a multi-hour weekly manual workflow into an automated data pipeline covering capture, filtering, cryptographic hashing, and cloud routing with **zero human intervention**.
+- 🛡️ **Automated Validation**: Built an automated daily validation engine that proactively detects discrepancies and broadcasts real-time chat alerts with impacted context.
+- 📊 **Monitoring Platform**: Architected an internal monitoring portal delivering live observability across **200+ entities**, complete with historical trend tracking and failure telemetry.
+- 🤖 **AI Tooling**: Prototyped internal developer portal tools leveraging LLM orchestration and RAG concepts to boost engineering velocity.
+
+#### 🔹 **R&D Intern** — [VALEO](https://www.valeo.com) *(Mar 2025 – Oct 2025)*
+- 💻 Automated repetitive operating system workflows utilizing PowerShell and Linux shell scripting.
+- 📈 Created interactive analytical dashboards using Looker Studio, BigQuery, and Google Apps Script to extract real-time project metrics.
+
+---
+
+### 📊 GitHub Activity & Metrics
+
+<div align="center">
+  <table border="0">
+    <tr>
+      <td>
+        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DineshRocky07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Dinesh's GitHub Stats" />
+      </td>
+      <td>
+        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DineshRocky07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
+
+  <br/>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DineshRocky07&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+### 🤝 Let's Connect & Collaborate!
+
+I'm always eager to collaborate on cutting-edge **Generative AI applications**, **autonomous agent systems**, and **scalable backend/cloud pipelines**.
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/dineshofficial07/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect_with_Dinesh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:dineshofficialkd@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Send_a_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/DineshRocky07">
+    <img src="https://img.shields.io/badge/GitHub-Follow_@DineshRocky07-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</div>
