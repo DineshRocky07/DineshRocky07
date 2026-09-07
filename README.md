@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=210&section=header&text=Dinesh%20T&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%2F%20GenAI%20Engineer%20%E2%80%A2%20LLMs%20%26%20RAG%20%E2%80%A2%20Autonomous%20Agents%20%E2%80%A2%20Cloud%20Automation&descAlignY=58&descAlign=50" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=210&section=header&text=Dinesh%20T&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%2F%20GenAI%20Engineer%20%E2%80%A2%20LLM%20%2F%20RAG%20%E2%80%A2%20Autonomous%20Agents%20%E2%80%A2%20Cloud%20Automation&descAlignY=58&descAlign=50" width="100%"/>
 
   <p align="center">
     <a href="https://www.linkedin.com/in/dineshofficial07/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
