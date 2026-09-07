@@ -184,17 +184,17 @@ flowchart LR
   <table border="0">
     <tr>
       <td>
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DineshRocky07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Dinesh's GitHub Stats" />
+        <img height="180em" src="https://github-readme-stats-fast.vercel.app/api?username=DineshRocky07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Dinesh's GitHub Stats" />
       </td>
       <td>
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DineshRocky07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+        <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=DineshRocky07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
       </td>
     </tr>
   </table>
 
   <br/>
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DineshRocky07&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=DineshRocky07&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
