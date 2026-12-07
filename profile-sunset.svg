@@ -1,1 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 245" role="img" aria-labelledby="title"><title id="title">Dinesh T — AI engineering under a neon sunset</title><defs><linearGradient id="sky" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#15112e"/><stop offset="1" stop-color="#442452"/></linearGradient><clipPath id="panel"><rect width="1000" height="245" rx="18"/></clipPath></defs><style>@keyframes glow{50%{opacity:.45}}.aura{animation:glow 4s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.aura{animation:none}}</style><g clip-path="url(#panel)"><rect width="1000" height="245" fill="url(#sky)"/><circle cx="786" cy="111" r="81" fill="#ff9eae"/><circle class="aura" cx="786" cy="111" r="92" fill="none" stroke="#fc8dab" stroke-width="2"/><path fill="#684670" d="M490 245l162-112 71 42 104-98 173 168z"/><path fill="#332846" d="M490 245l199-82 57 24 95-68 159 87v39z"/><path fill="#191a31" d="M480 245l185-39 66 17 165-76 104 35v63z"/><g fill="#fff1dd" font-family="Segoe UI, sans-serif"><text x="52" y="119" font-size="76" font-weight="700">Dinesh T</text><text x="56" y="165" font-size="24">AI engineering · Python automation</text></g><path class="aura" d="M57 187h310" stroke="#ffa4bf" stroke-width="3"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">Dinesh T — neon mountain skyline</title>
+<desc id="desc">An illuminated dimensional nameplate above a perspective grid. Petals drift past a setting sun and layered mountain ridges.</desc>
+<defs>
+  <linearGradient id="sky" x2="90%" y2="85%"><stop stop-color="#100e2d"/><stop offset=".55" stop-color="#322045"/><stop offset="1" stop-color="#804464"/></linearGradient>
+  <linearGradient id="sun" x2="0" y2="100%"><stop stop-color="#fff1bc"/><stop offset=".6" stop-color="#ffb394"/><stop offset="1" stop-color="#fd668c"/></linearGradient>
+  <linearGradient id="face" x2="0" y2="100%"><stop stop-color="white"/><stop offset="1" stop-color="#ffd0e8"/></linearGradient>
+  <linearGradient id="shade"><stop stop-color="#17132f"/><stop offset="1" stop-color="#17132f" stop-opacity="0"/></linearGradient>
+  <clipPath id="frame"><rect width="1000" height="300" rx="20"/></clipPath>
+  <text id="name" x="49" y="145" font-family="Segoe UI,Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-4">Dinesh T</text>
+  <path id="petal" d="M0 0Q4-10 13-8Q12 1 0 0Z" fill="#ffd2dd"/>
+</defs>
+<style>
+@keyframes far{to{transform:translateX(-8px)}}@keyframes near{to{transform:translateX(12px)}}
+@keyframes drift{to{transform:translate(86px,40px) rotate(22deg)}}
+@keyframes glimmer{to{opacity:.3}}
+.far{animation:far 8s ease-in-out infinite alternate}.near{animation:near 8s ease-in-out infinite alternate}
+.petal{animation:drift 6s ease-in-out infinite alternate}.second{animation-delay:-3s}.stars{animation:glimmer 4s ease-in-out infinite alternate}
+@media(prefers-reduced-motion:reduce){.far,.near,.petal,.stars{animation:none}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1000" height="300" fill="url(#sky)"/>
+<g class="stars" fill="#ffecdf"><path transform="translate(475 40)" d="M0-4 1-1 4 0 1 1 0 4-1 1-4 0-1-1Z"/><path transform="translate(566 65)" d="M0-4 1-1 4 0 1 1 0 4-1 1-4 0-1-1Z"/><path transform="translate(637 19)" d="M0-4 1-1 4 0 1 1 0 4-1 1-4 0-1-1Z"/><path transform="translate(704 48)" d="M0-4 1-1 4 0 1 1 0 4-1 1-4 0-1-1Z"/><path transform="translate(927 61)" d="M0-4 1-1 4 0 1 1 0 4-1 1-4 0-1-1Z"/><path transform="translate(962 29)" d="M0-4 1-1 4 0 1 1 0 4-1 1-4 0-1-1Z"/></g>
+<circle cx="812" cy="113" r="78" fill="url(#sun)"/><circle cx="812" cy="113" r="87" fill="none" stroke="#ffb9b4" opacity=".5"/>
+<g class="far"><path fill="#925678" d="M380 236 587 123 648 149 765 63 844 146 907 111 1040 203V250H380Z"/><path fill="#d78a95" d="m719 98 46-35 24 25-24-12-15 15 3-11z"/></g>
+<g class="near"><path fill="#422e52" d="M330 242 603 169 650 182 726 135 786 160 885 101 1030 182V250H330Z"/><path fill="#261d39" d="M310 250 611 200 666 213 755 177 815 193 939 137 1040 172V253Z"/></g>
+<path fill="#17152c" d="M0 225H1000V300H0Z"/><g stroke="#9e659a" opacity=".42"><path d="M690 225 -700 300"/><path d="M690 225 -260 300"/><path d="M690 225 0 300"/><path d="M690 225 240 300"/><path d="M690 225 440 300"/><path d="M690 225 610 300"/><path d="M690 225 820 300"/><path d="M690 225 1050 300"/><path d="M690 225 1390 300"/><path d="M690 225 1850 300"/><path d="M0 232H1000M0 245H1000M0 266H1000M0 296H1000"/></g>
+<rect width="630" height="300" fill="url(#shade)"/>
+<g aria-hidden="true"><use xlink:href="#name" transform="translate(8 8)" fill="#49233f"/><use xlink:href="#name" transform="translate(6 6)" fill="#823455"/><use xlink:href="#name" transform="translate(4 4)" fill="#b14a72"/><use xlink:href="#name" transform="translate(2 2)" fill="#d5779d"/><use xlink:href="#name" fill="url(#face)"/></g>
+<text x="55" y="192" fill="#f7e3ec" font-size="25" font-family="Segoe UI,Arial,sans-serif">AI engineering · Python automation</text>
+<g transform="translate(548 64)"><use class="petal" xlink:href="#petal"/></g><g transform="translate(885 37)"><use class="petal second" xlink:href="#petal"/></g>
+</g></svg>
