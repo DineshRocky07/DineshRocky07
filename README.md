@@ -1,6 +1,6 @@
-# Dinesh T
+![Dinesh T — animated sunset name banner](profile-sunset.svg)
 
-**AI engineering · Retrieval systems · Python automation**<br>
+**Anime fan · AI engineer · Python developer**<br>
 Chennai, India
 
 I build systems that turn documents and operational data into answers people can check. Pick a project below to follow one input through the code.
@@ -14,6 +14,42 @@ I build systems that turn documents and operational data into answers people can
 [LinkedIn](https://www.linkedin.com/in/dineshofficial07/) · [Email](mailto:dineshofficialkd@gmail.com) · [Engineering experience](#-engineering-experience--impact)
 
 ---
+
+## Repository directory
+
+[Browse all repositories on GitHub](https://github.com/DineshRocky07?tab=repositories). This index lists the public repositories visible when the profile was updated.
+
+<details>
+<summary>Explore all 24 public repositories</summary>
+
+| Repository | About |
+| --- | --- |
+| [first-web-memoriesfirst-web-memories](https://github.com/DineshRocky07/first-web-memoriesfirst-web-memories) | My first website — built from scratch with HTML & CSS (no AI), preserving my early web dev memories.     A personal memories project and my very first hand-coded website using HTML and CSS.     My first website built without AI — a nostalgic HTML & CSS project. |
+| [affiliate-automation-public](https://github.com/DineshRocky07/affiliate-automation-public) | Python |
+| [reflexion-agent](https://github.com/DineshRocky07/reflexion-agent) | reflexional-agent use Lang graph |
+| [focus-os](https://github.com/DineshRocky07/focus-os) | own monitoring website for my own task |
+| [litellm-learning](https://github.com/DineshRocky07/litellm-learning) | litellm-learning for prod  |
+| [DineshRocky07](https://github.com/DineshRocky07/DineshRocky07) | Repository |
+| [photograph_prd](https://github.com/DineshRocky07/photograph_prd) | TypeScript |
+| [langgraph-learning](https://github.com/DineshRocky07/langgraph-learning) | Simple guides, tutorials, and code examples for learning LangGraph |
+| [Rag_CHATBOT](https://github.com/DineshRocky07/Rag_CHATBOT) | Python |
+| [Auto-Analysis-Log](https://github.com/DineshRocky07/Auto-Analysis-Log) |  An automated, one-click dashboard that leverages Generative AI to instantly visualize and analyze CSV datasets with interactive Plotly charts |
+| [apps-script-devops-lab](https://github.com/DineshRocky07/apps-script-devops-lab) | Learning DevOps and CI/CD by building, versioning, testing, and deploying a Google Apps Script web application using Git, GitHub, GitHub Actions, and professional development workflows. |
+| [new-](https://github.com/DineshRocky07/new-) | Repository |
+| [ai-playground](https://github.com/DineshRocky07/ai-playground) | Do small task for brushup |
+| [Crypto-Market-Tracker-agent](https://github.com/DineshRocky07/Crypto-Market-Tracker-agent) | pure langchain agent |
+| [SmartPDF-MCP](https://github.com/DineshRocky07/SmartPDF-MCP) | MDX |
+| [LangChain--Agentic-AI](https://github.com/DineshRocky07/LangChain--Agentic-AI) | Langchain_RAG_Beginner Instructor: Eden Marco |
+| [ML_Learning](https://github.com/DineshRocky07/ML_Learning) | Learing ML for LMS |
+| [Langchain_Learn](https://github.com/DineshRocky07/Langchain_Learn) | Langchain_RAG_Beginner use DeepLearning.AI course  |
+| [docs](https://github.com/DineshRocky07/docs) | MDX |
+| [MCP-pizza-Website](https://github.com/DineshRocky07/MCP-pizza-Website) | Python |
+| [BalaPhoto](https://github.com/DineshRocky07/BalaPhoto) | HTML |
+| [Git-GitHub-Learning](https://github.com/DineshRocky07/Git-GitHub-Learning) | Repository |
+| [my-ai-servant-contract](https://github.com/DineshRocky07/my-ai-servant-contract) | My personal servant API design using OpenAPI 3.0.  |
+| [Titanic_EDA_Analysis](https://github.com/DineshRocky07/Titanic_EDA_Analysis) | Jupyter Notebook |
+
+</details>
 
 ### 👨‍💻 Executive Summary
 
