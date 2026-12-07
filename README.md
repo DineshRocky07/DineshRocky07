@@ -62,6 +62,10 @@ flowchart LR
 
 ---
 
+### Learn with my projects
+
+Start with the [BNS retrieval prototype](https://github.com/DineshRocky07/Rag_CHATBOT). Trace one question from input to retrieved passages to generated answer. Then ask a question the documents cannot answer. Compare the evidence used in each run to understand retrieval quality and grounding.
+
 ### 🌟 Featured Projects
 
 <table>
