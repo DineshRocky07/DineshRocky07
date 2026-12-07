@@ -1,17 +1,17 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21&height=210&section=header&text=Dinesh%20T&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%2F%20GenAI%20Engineer%20%E2%80%A2%20LLM%20%2F%20RAG%20%E2%80%A2%20Autonomous%20Agents%20%E2%80%A2%20Cloud%20Automation&descAlignY=58&descAlign=50" width="100%"/>
+# Dinesh T
 
-  <p align="center">
-    <a href="https://www.linkedin.com/in/dineshofficial07/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="mailto:dineshofficialkd@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-    <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-4285F4?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location"/>
-    <img src="https://komarev.com/ghpvc/?username=DineshRocky07&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile Views"/>
-  </p>
+**AI engineering · Retrieval systems · Python automation**<br>
+Chennai, India
 
-  <p align="center">
-    <strong>Building robust RAG architectures, autonomous AI agents, and enterprise-grade automation pipelines.</strong>
-  </p>
-</div>
+I build systems that turn documents and operational data into answers people can check. Pick a project below to follow one input through the code.
+
+| Explore | Try this first |
+| :--- | :--- |
+| **[Legal retrieval](https://github.com/DineshRocky07/Rag_CHATBOT)** | Choose a question, inspect the retrieved passage, and decide whether it supports the answer. |
+| **[Agent workflows](https://github.com/DineshRocky07/LangChain--Agentic-AI)** | Track one tool call from the model's request to the result returned to the workflow. |
+| **[Document extraction](https://github.com/DineshRocky07/SmartPDF-MCP)** | Pick one PDF field and compare the structured value with the source page. |
+
+[LinkedIn](https://www.linkedin.com/in/dineshofficial07/) · [Email](mailto:dineshofficialkd@gmail.com) · [Engineering experience](#-engineering-experience--impact)
 
 ---
 
@@ -61,16 +61,6 @@ flowchart LR
 ```
 
 ---
-
-## Explore the portfolio
-
-[Featured projects](#-featured-projects) · [Engineering experience](#-engineering-experience--impact)
-
-| If you want to learn… | Start here | First exercise |
-| --- | --- | --- |
-| How a RAG answer uses evidence | [Legal retrieval prototype](https://github.com/DineshRocky07/Rag_CHATBOT) | Trace one answer back to its source passage. |
-| How an agent chooses its next step | [Agentic AI workflows](https://github.com/DineshRocky07/LangChain--Agentic-AI) | Follow one input through tool selection and inspect the returned result. |
-| How documents become structured data | [SmartPDF-MCP](https://github.com/DineshRocky07/SmartPDF-MCP) | Compare extracted fields with one sample page. |
 
 <details>
 <summary>Try a retrieval experiment</summary>
