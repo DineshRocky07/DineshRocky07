@@ -62,9 +62,22 @@ flowchart LR
 
 ---
 
-### Learn with my projects
+## Explore the portfolio
 
-Start with the [BNS retrieval prototype](https://github.com/DineshRocky07/Rag_CHATBOT). Trace one question from input to retrieved passages to generated answer. Then ask a question the documents cannot answer. Compare the evidence used in each run to understand retrieval quality and grounding.
+[Featured projects](#-featured-projects) · [Engineering experience](#-engineering-experience--impact)
+
+| If you want to learn… | Start here | First exercise |
+| --- | --- | --- |
+| How a RAG answer uses evidence | [Legal retrieval prototype](https://github.com/DineshRocky07/Rag_CHATBOT) | Trace one answer back to its source passage. |
+| How an agent chooses its next step | [Agentic AI workflows](https://github.com/DineshRocky07/LangChain--Agentic-AI) | Follow one input through tool selection and inspect the returned result. |
+| How documents become structured data | [SmartPDF-MCP](https://github.com/DineshRocky07/SmartPDF-MCP) | Compare extracted fields with one sample page. |
+
+<details>
+<summary>Try a retrieval experiment</summary>
+
+Write two questions about the same document. Make the first answerable from a specific passage and the second depend on a detail the document omits. For each, record the retrieved passage and whether it supports the response. This separates retrieval failures from unsupported generation.
+
+</details>
 
 ### 🌟 Featured Projects
 
