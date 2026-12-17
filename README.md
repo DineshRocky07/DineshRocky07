@@ -15,6 +15,19 @@ I build systems that turn documents and operational data into answers people can
 
 I am building a Python chatbot with LiteLLM and MCP to answer questions like "Which columns are in this table?" and fetch sample rows from BigQuery using read-only tools.
 
+| # | Mini challenge | What I’m learning |
+| ---: | --- | --- |
+| 1 | Build a basic LiteLLM chatbot | LLM requests, messages, tokens, and temperature |
+| 2 | Implement tool calling manually | How a model requests a function and Python runs it |
+| 3 | Build an MCP server | Tools, resources, prompts, and the MCP protocol |
+| 4 | Build an MCP client | Connecting to a server, discovering tools, and calling them |
+| 5 | Connect LiteLLM to MCP | How the agent returns tool results to the model and gets a final answer |
+| 6 | Connect Python to BigQuery | Authentication, datasets, and tables |
+| 7 | Expose BigQuery through MCP | Retrieving metadata and inspecting table schemas |
+| 8 | Translate natural language into SQL | Using the actual table schema to generate SQL |
+| 9 | Add safeguards and error handling | Read-only access, query validation, and cost limits |
+| 10 | Complete and demonstrate the chatbot | Architecture, testing, and debugging |
+
 [LinkedIn](https://www.linkedin.com/in/dineshofficial07/) · [Email](mailto:dineshofficialkd@gmail.com) · [Engineering experience](#-engineering-experience--impact)
 
 ---
