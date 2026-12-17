@@ -3,31 +3,50 @@
 **Anime fan · AI engineer · Python developer**<br>
 Chennai, India
 
-I build systems that turn documents and operational data into answers people can check. Pick a project below to follow one input through the code.
+I’m Dinesh, also known as Rocky. I build Python tools and study how AI systems learn, retrieve evidence and use tools. By the end of **2027**, I want to design, debug and ship AI applications independently, with examples that other developers can run.
 
-| Explore | Try this first |
-| :--- | :--- |
-| **[Legal retrieval](https://github.com/DineshRocky07/Rag_CHATBOT)** | Choose a question, inspect the retrieved passage, and decide whether it supports the answer. |
-| **[Agent workflows](https://github.com/DineshRocky07/LangChain--Agentic-AI)** | Track one tool call from the model's request to the result returned to the workflow. |
-| **[Document extraction](https://github.com/DineshRocky07/SmartPDF-MCP)** | Pick one PDF field and compare the structured value with the source page. |
+[Main projects](#main-projects) · [Mini projects](#ai-engineering-mini-projects) · [All repositories](https://github.com/DineshRocky07?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/dineshofficial07/)
+
+## Main projects
+
+On larger builds, I choose the problem, work through the design and test the results. AI writes most of the implementation. I trace how data moves through each system, check where it fails and decide what to change.
+
+| Project | What I’m building | Where to start |
+| --- | --- | --- |
+| **[RockyLM](https://github.com/DineshRocky07/rockylm)** | A tiny character-level Transformer trained on CPU. I followed one prediction from token IDs through attention, training and generation. | [Try the 10-minute lesson](https://github.com/DineshRocky07/rockylm#10-minute-quick-start) |
+| **[VoidLaw V2](https://github.com/DineshRocky07/VoidLaw-V2)** | An Indian legal research assistant in the planning stage. My first goal is to cite a relevant passage and stop when evidence runs out. | [Explore the V1 prototype](https://github.com/DineshRocky07/Rag_CHATBOT) |
+| **[SmartPDF-MCP](https://github.com/DineshRocky07/SmartPDF-MCP)** | A tool that turns PDF content into structured data for AI agents. | Compare an extracted field with its source page. |
+| **[Cursor Agent Lab](https://github.com/DineshRocky07/cursor-agent-lab)** | A browser automation lab with a practice email form and a local job application tracker. | [Walk through the demo](https://github.com/DineshRocky07/cursor-agent-lab/blob/main/LEARNING.md) |
+
+> **One result that changed how I test models**<br>
+> RockyLM reproduced all 14 practice replies. It answered “what is an epoch” correctly, then failed on “explain epoch”. Now I test familiar questions and new wording side by side. [See the experiment and raw replies](https://github.com/DineshRocky07/rockylm/tree/main/v5).
 
 ## AI engineering mini projects
 
-| Mini project | Focus | Status |
-| --- | --- | --- |
-| **BigQuery AI Chatbot** | LiteLLM, MCP, BigQuery | **In progress** |
-| Multi-tool AI Assistant | LangChain, tool calling | Planned |
-| Stateful AI Assistant | LangGraph, state, memory | Planned |
-| Self-correcting Research Agent | ReAct and Reflection agents | Planned |
-| Document Intelligence Bot | RAG, embeddings, vector databases | Planned |
-| Advanced Knowledge Assistant | Agentic RAG, hybrid search, reranking | Planned |
-| AI Research Team | Multi-agent systems | Planned |
-| Autonomous Task Agent | Deep agents, planning, subagents | Planned |
-| AI Quality Monitoring System | Evaluation, observability, guardrails | Planned |
-| Deploy AI applications | Docker, CI/CD, Kubernetes | Planned |
-| Production-grade capstone | System design and agentic architecture | Planned |
+I use small projects to practice one skill at a time. My estimated split is **70% my own work and 30% AI assistance**. I work through the code and debugging myself, with AI helping me explore approaches, explain errors and think of tests.
 
-[LinkedIn](https://www.linkedin.com/in/dineshofficial07/) · [Email](mailto:dineshofficialkd@gmail.com) · [Engineering experience](#-engineering-experience--impact)
+**In progress · BigQuery AI Chatbot**<br>
+I’m connecting LiteLLM, MCP and BigQuery. My first test is to ask a question in plain English and compare the answer with a SQL query I can verify by hand. [Explore my LiteLLM exercises](https://github.com/DineshRocky07/litellm-learning).
+
+<details>
+<summary><strong>My 2027 roadmap · 10 planned mini projects</strong></summary>
+
+| Project | Skill to practice | How I’ll test it |
+| --- | --- | --- |
+| Multi-tool AI Assistant | LangChain and tool calling | Check whether each request reaches the right tool. |
+| Stateful AI Assistant | LangGraph and memory | Resume a conversation after a restart. |
+| Self-correcting Research Agent | ReAct and reflection | Catch a claim its source fails to support. |
+| Document Intelligence Bot | RAG, embeddings and vector search | Trace an answer to the correct PDF page. |
+| Advanced Knowledge Assistant | Agentic RAG, hybrid search and reranking | Compare retrieval methods on the same questions. |
+| AI Research Team | Multi-agent workflows | Follow a claim from researcher to reviewer. |
+| Autonomous Task Agent | Planning and subagents | Pause before an action that requires approval. |
+| AI Quality Monitoring System | Evaluation, observability and guardrails | Detect a drop in answer quality after a change. |
+| AI Application Deployment | Docker, CI/CD and Kubernetes | Deploy a service and rehearse a rollback. |
+| Production capstone | System design and agent architecture | Publish a demo with failure cases and measured results. |
+
+</details>
+
+Follow **@DineshRocky07** for build notes, runnable experiments and the mistakes I find along the way. If you try a project, I’d love to hear which example broke first.
 
 ---
 
@@ -36,11 +55,14 @@ I build systems that turn documents and operational data into answers people can
 [Browse all repositories on GitHub](https://github.com/DineshRocky07?tab=repositories). This index lists the public repositories visible when the profile was updated.
 
 <details>
-<summary>Explore all 24 public repositories</summary>
+<summary>Explore all 27 public repositories</summary>
 
 | Repository | About |
 | --- | --- |
-| [first-web-memoriesfirst-web-memories](https://github.com/DineshRocky07/first-web-memoriesfirst-web-memories) | My first website — built from scratch with HTML & CSS (no AI), preserving my early web dev memories.     A personal memories project and my very first hand-coded website using HTML and CSS.     My first website built without AI — a nostalgic HTML & CSS project. |
+| [rockylm](https://github.com/DineshRocky07/rockylm) | Tiny Transformer and local model comparisons. |
+| [VoidLaw-V2](https://github.com/DineshRocky07/VoidLaw-V2) | Legal research assistant design and retrieval exercises. |
+| [cursor-agent-lab](https://github.com/DineshRocky07/cursor-agent-lab) | Browser automation and a local job application tracker. |
+| [first-web-memoriesfirst-web-memories](https://github.com/DineshRocky07/first-web-memoriesfirst-web-memories) | My first hand-coded HTML and CSS website. |
 | [affiliate-automation-public](https://github.com/DineshRocky07/affiliate-automation-public) | Python |
 | [reflexion-agent](https://github.com/DineshRocky07/reflexion-agent) | reflexional-agent use Lang graph |
 | [focus-os](https://github.com/DineshRocky07/focus-os) | own monitoring website for my own task |
