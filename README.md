@@ -11,6 +11,10 @@ I build systems that turn documents and operational data into answers people can
 | **[Agent workflows](https://github.com/DineshRocky07/LangChain--Agentic-AI)** | Track one tool call from the model's request to the result returned to the workflow. |
 | **[Document extraction](https://github.com/DineshRocky07/SmartPDF-MCP)** | Pick one PDF field and compare the structured value with the source page. |
 
+**Mini project · BigQuery MCP Chatbot — In progress**
+
+I am building a Python chatbot with LiteLLM and MCP to answer questions like "Which columns are in this table?" and fetch sample rows from BigQuery using read-only tools.
+
 [LinkedIn](https://www.linkedin.com/in/dineshofficial07/) · [Email](mailto:dineshofficialkd@gmail.com) · [Engineering experience](#-engineering-experience--impact)
 
 ---
