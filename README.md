@@ -1,4 +1,4 @@
-<img width="100%" src="art/dinesh.png" alt="Dinesh T · Rocky · Applied AI and Python automation · Chennai, India">
+<img width="100%" src="art/orbit.gif" alt="Dinesh T · Rocky · Applied AI and Python automation · Chennai, India">
 
 <p align="center"><a href="https://www.linkedin.com/in/dineshofficial07/"><strong>LinkedIn ↗</strong></a>　 · 　<a href="https://github.com/DineshRocky07?tab=repositories">Repositories</a>　 · 　<a href="https://github.com/DineshRocky07/DineshRocky07/blob/main/AI_PROJECTS_AND_ROLES.md#project-index">Project roadmap</a>　 · 　<a href="https://github.com/DineshRocky07/affiliate-automation-public/blob/main/VERIFICATION.md">Test report</a></p>
 
@@ -28,6 +28,8 @@ Extract PDF content, validate the JSON with Pydantic and make the tool available
 
 **[VoidLaw V2](https://github.com/DineshRocky07/VoidLaw-V2)**　·　Legal search<br>
 The [first prototype](https://github.com/DineshRocky07/Rag_CHATBOT) retrieves legal passages. My next goal is to show when there is too little evidence to answer.
+
+<img width="100%" src="art/shore.gif" alt="Pixel art of a train passing a lighthouse on the Chennai coast at sunset">
 
 ## AI engineering mini projects
 
