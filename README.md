@@ -1,42 +1,37 @@
-![Dinesh T above a sunset skyline](profile-sunset.svg)
+<img width="100%" src="art/dinesh.png" alt="Dinesh T · Rocky · Applied AI and Python automation · Chennai, India">
 
-# Dinesh T · Rocky
+<p align="center"><a href="https://www.linkedin.com/in/dineshofficial07/"><strong>LinkedIn ↗</strong></a>　 · 　<a href="https://github.com/DineshRocky07?tab=repositories">Repositories</a>　 · 　<a href="https://github.com/DineshRocky07/DineshRocky07/blob/main/AI_PROJECTS_AND_ROLES.md#project-index">Project roadmap</a>　 · 　<a href="https://github.com/DineshRocky07/affiliate-automation-public/blob/main/VERIFICATION.md">Test report</a></p>
 
-**Applied AI and Python automation** · Chennai, India · [LinkedIn](https://www.linkedin.com/in/dineshofficial07/) · [Repositories](https://github.com/DineshRocky07?tab=repositories)
-
-I build tools that help people check an AI answer against its source. I also train small models to understand where their answers come from.
-
-[30-minute revision](#30-minute-revision) · [Projects](#main-projects) · [11 projects and roles](https://github.com/DineshRocky07/DineshRocky07/blob/main/AI_PROJECTS_AND_ROLES.md#project-index) · [Affiliate test report](https://github.com/DineshRocky07/affiliate-automation-public/blob/main/VERIFICATION.md)
+I’m **Dinesh**, also known as **Rocky**. I build Python tools that turn documents into structured data and help readers verify AI answers against the sources. I also train small language models from scratch.
 
 ## 30-minute revision
 
-Pick one question. Try answering it before you open the guide. Each lesson works in the browser without an API key.
+<p align="center"><a href="https://github.com/DineshRocky07/LangChain--Agentic-AI/blob/Rag/RECALL.md"><img width="32%" src="art/chain.png" alt="LangChain revision · Tool calls and retrieval"></a> <a href="https://github.com/DineshRocky07/langgraph-learning/blob/main/RECALL.md"><img width="32%" src="art/graph.png" alt="LangGraph revision · State, routing and agent loops"></a> <a href="https://github.com/DineshRocky07/rockylm/blob/main/RECALL.md"><img width="32%" src="art/lm.png" alt="RockyLM revision · From one neuron to a conversation"></a></p>
 
-| Time | Open the guide | Question to answer |
-| --- | --- | --- |
-| 00–10 min | **[01 · LangChain](https://github.com/DineshRocky07/LangChain--Agentic-AI/blob/Rag/RECALL.md)** | Who calls the tool, and how does its result get back to the model? Compare ReAct, RAG and LCEL. |
-| 10–20 min | **[02 · LangGraph](https://github.com/DineshRocky07/langgraph-learning/blob/main/RECALL.md)** | Trace state through the nodes. Which edge stops the agent, and what survives a restart? |
-| 20–30 min | **[03 · RockyLM](https://github.com/DineshRocky07/rockylm/blob/main/RECALL.md)** | How does a neuron become part of a Transformer? Follow attention, training and inference from V1 to V5. |
+<p align="center"><a href="https://github.com/DineshRocky07/LangChain--Agentic-AI/blob/Rag/RECALL.md">01　LangChain</a>　 · 　<a href="https://github.com/DineshRocky07/langgraph-learning/blob/main/RECALL.md">02　LangGraph</a>　 · 　<a href="https://github.com/DineshRocky07/rockylm/blob/main/RECALL.md">03　RockyLM</a></p>
 
 ## Main projects
 
-**[Affiliate automation](https://github.com/DineshRocky07/affiliate-automation-public)** · **55 of 55 offline tests passed** on [revision 3b20440](https://github.com/DineshRocky07/affiliate-automation-public/commit/3b20440). [See the command, test scope and limits](https://github.com/DineshRocky07/affiliate-automation-public/blob/main/VERIFICATION.md).
+<p align="center"><a href="https://github.com/DineshRocky07/DineshRocky07/blob/main/AI_PROJECTS_AND_ROLES.md"><img width="49%" src="art/roadmap.png" alt="TokenGuard AI · four-week build plan and 11 project ideas"></a> <a href="https://github.com/DineshRocky07/affiliate-automation-public/blob/main/VERIFICATION.md"><img width="49%" src="art/tests.png" alt="Affiliate bot · 55 offline tests passed at revision 3b20440"></a></p>
 
-**[TokenGuard AI · design stage](https://github.com/DineshRocky07/DineshRocky07/blob/main/AI_PROJECTS_AND_ROLES.md)** · Can we catch a repeated model request in a pull request and prove the fix preserves the answer? [Four-week plan](https://github.com/DineshRocky07/DineshRocky07/blob/main/AI_PROJECTS_AND_ROLES.md#four-week-build-plan)
+**[TokenGuard AI](https://github.com/DineshRocky07/DineshRocky07/blob/main/AI_PROJECTS_AND_ROLES.md)**　·　Design in progress<br>
+Can a pull request check catch repeated LLM calls and prove the cheaper version still gives a correct answer? [Read the build plan](https://github.com/DineshRocky07/DineshRocky07/blob/main/AI_PROJECTS_AND_ROLES.md#four-week-build-plan).
 
-| Project | What I’m building | Where to start |
-| --- | --- | --- |
-| **[RockyLM](https://github.com/DineshRocky07/rockylm)** | A tiny character-level Transformer trained on CPU. I followed one prediction from token IDs through attention, training and generation. | [Try the 10-minute lesson](https://github.com/DineshRocky07/rockylm#10-minute-quick-start) |
-| **[VoidLaw V2](https://github.com/DineshRocky07/VoidLaw-V2)** | An Indian legal research assistant in the planning stage. My first goal is to cite a relevant passage and stop when evidence runs out. | [Explore the V1 prototype](https://github.com/DineshRocky07/Rag_CHATBOT) |
-| **[SmartPDF-MCP](https://github.com/DineshRocky07/SmartPDF-MCP)** | A tool that turns PDF content into structured data for AI agents. | Compare an extracted field with its source page. |
-| **[Cursor Agent Lab](https://github.com/DineshRocky07/cursor-agent-lab)** | A browser automation lab with a practice email form and a local job application tracker. | [Walk through the demo](https://github.com/DineshRocky07/cursor-agent-lab/blob/main/LEARNING.md) |
+**[Affiliate automation](https://github.com/DineshRocky07/affiliate-automation-public)**　·　Python and Telegram<br>
+Check link eligibility, prepare a caption and preview a Telegram post. [See the 55 offline tests and their limits](https://github.com/DineshRocky07/affiliate-automation-public/blob/main/VERIFICATION.md).
 
-> **A test that changed how I evaluate models**<br>
-> RockyLM answered “what is an epoch” correctly, then failed on “explain epoch”. Now I compare familiar questions with new wording. [See the raw replies](https://github.com/DineshRocky07/rockylm/tree/main/v5).
+**[RockyLM](https://github.com/DineshRocky07/rockylm)**　·　Character-level Transformer<br>
+My model could answer “what is an epoch” but failed on “explain epoch”. [Compare the actual responses](https://github.com/DineshRocky07/rockylm/tree/main/v5).
+
+**[SmartPDF-MCP](https://github.com/DineshRocky07/SmartPDF-MCP)**　·　Document processing<br>
+Extract PDF content, validate the JSON with Pydantic and make the tool available to agents through MCP.
+
+**[VoidLaw V2](https://github.com/DineshRocky07/VoidLaw-V2)**　·　Legal search<br>
+The [first prototype](https://github.com/DineshRocky07/Rag_CHATBOT) retrieves legal passages. My next goal is to show when there is too little evidence to answer.
 
 ## AI engineering mini projects
 
-**[BigQuery AI Chatbot · in progress](https://github.com/DineshRocky07/litellm-learning)** · I’m connecting LiteLLM, MCP and BigQuery. My first check compares a natural-language answer with a SQL result I can verify by hand.
+[Cursor Agent Lab](https://github.com/DineshRocky07/cursor-agent-lab/blob/main/LEARNING.md) explores browser automation with a practice form. In [BigQuery AI Chatbot](https://github.com/DineshRocky07/litellm-learning), I’m comparing natural-language answers with SQL results I can verify by hand.
 
 <details>
 <summary><strong>My 2027 roadmap · 10 planned mini projects</strong></summary>
@@ -56,15 +51,14 @@ Pick one question. Try answering it before you open the guide. Each lesson works
 
 </details>
 
-## How I work
+<details>
+<summary><strong>How I work and what I use</strong></summary>
 
 I choose the problem, trace the data flow and test failure cases. AI helps write much of the implementation on larger builds. I use smaller exercises to practise coding and debugging independently. My goal for 2027 is to design, debug and ship AI applications independently.
 
 **Tools I use** · Python, SQL, FastAPI, LangChain, LangGraph, Gemini, Pinecone, BigQuery and Docker
 
-## Repository directory
-
-[Earlier profile with architecture diagrams and experience notes](https://github.com/DineshRocky07/DineshRocky07/blob/91d7f76/README.md)
+</details>
 
 <details>
 <summary>Browse the repository directory</summary>
