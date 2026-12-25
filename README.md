@@ -33,14 +33,20 @@ The [first prototype](https://github.com/DineshRocky07/Rag_CHATBOT) retrieves le
 
 ## AI engineering mini projects
 
-[Cursor Agent Lab](https://github.com/DineshRocky07/cursor-agent-lab/blob/main/LEARNING.md) explores browser automation with a practice form. In [BigQuery AI Chatbot](https://github.com/DineshRocky07/litellm-learning), I’m comparing natural-language answers with SQL results I can verify by hand.
+**[01 · BigQuery AI Assistant](https://github.com/DineshRocky07/bigquery-mcp-chatbot)** · Completed locally<br>
+Ask questions in plain English and inspect the SQL, results and scan usage. Built with Gemini, LangChain, MCP and Streamlit. [See the dashboard](https://github.com/DineshRocky07/bigquery-mcp-chatbot#bigquery-ai-assistant).
+
+**[02 · VOID AI Assistant](https://github.com/DineshRocky07/void-ai-assistant)** · In progress<br>
+Local chat runs on Ollama. I’m building model routing, browser automation with Playwright and permission checks for desktop tools.
+
+[Cursor Agent Lab](https://github.com/DineshRocky07/cursor-agent-lab/blob/main/LEARNING.md) explores browser automation with a practice form.
 
 <details>
-<summary><strong>My 2027 roadmap · 10 planned mini projects</strong></summary>
+<summary><strong>AI engineering roadmap · 1 in progress and 9 planned</strong></summary>
 
 | Project | Skill to practice | How I’ll test it |
 | --- | --- | --- |
-| Multi-tool AI Assistant | LangChain and tool calling | Check whether each request reaches the right tool. |
+| [VOID AI Assistant](https://github.com/DineshRocky07/void-ai-assistant) · In progress | LangChain and tool calling | Check whether each request reaches the right tool. |
 | Stateful AI Assistant | LangGraph and memory | Resume a conversation after a restart. |
 | Self-correcting Research Agent | ReAct and reflection | Catch a claim its source fails to support. |
 | Document Intelligence Bot | RAG, embeddings and vector search | Trace an answer to the correct PDF page. |
