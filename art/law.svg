@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Arial,Helvetica,sans-serif">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" opacity=".18"/></pattern></defs>
+<rect width="760" height="420" rx="18" fill="#142a5a"/><rect width="760" height="420" rx="18" fill="url(#grid)"/>
+<g transform="translate(68,47)"><rect y="12" width="624" height="326" fill="#001d4e" rx="17" opacity=".11"/><rect width="624" height="326" rx="17" fill="#fff"/>
+<path d="M0 66H624" stroke="#dce5f2"/><rect x="26" y="17" width="32" height="32" rx="9" fill="#224bdf"/><text x="42" y="41" font-size="24" text-anchor="middle" fill="white">§</text>
+<text x="70" y="41" fill="#0f2040" font-size="23" font-weight="bold">Law Bot V1</text><text x="593" y="40" text-anchor="end" font-size="16" fill="#576888">Example search</text>
+<rect x="27" y="90" width="570" height="53" rx="11" fill="#eef3ff"/><circle cx="53" cy="114" r="8" fill="none" stroke="#3f63da" stroke-width="2.5"/><path d="m59 120 7 7" stroke="#3f63da" stroke-width="2.5"/><text x="82" y="124" fill="#172a50" font-size="21">Where does the BNS discuss theft?</text>
+<path d="M30 173V289" stroke="#2b56f5" stroke-width="4"/>
+<text x="51" y="190" font-size="16" letter-spacing="2" fill="#214bdb">SOURCE DOCUMENT</text><text x="50" y="229" font-weight="bold" font-size="24" fill="#112447">Bharatiya Nyaya Sanhita, 2023</text>
+<path d="M52 255h208m11 0h140m9 0h90M52 278h302" stroke="#e0e7f5" stroke-width="10" stroke-linecap="round"/></g></svg>
