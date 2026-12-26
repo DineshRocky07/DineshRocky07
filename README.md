@@ -36,17 +36,20 @@ The [first prototype](https://github.com/DineshRocky07/Rag_CHATBOT) retrieves le
 **[01 · BigQuery AI Assistant](https://github.com/DineshRocky07/bigquery-mcp-chatbot)** · Completed locally<br>
 Ask questions in plain English and inspect the SQL, results and scan usage. Built with Gemini, LangChain, MCP and Streamlit. [See the dashboard](https://github.com/DineshRocky07/bigquery-mcp-chatbot#bigquery-ai-assistant).
 
-**[02 · VOID AI Assistant](https://github.com/DineshRocky07/void-ai-assistant)** · In progress<br>
+**[02 · Multi-tool AI Assistant](https://github.com/DineshRocky07/ai-engineering-labs/tree/main/02-multi-tool)** · Completed<br>
+LangChain fetches live Chennai weather and passes the result to a calculator. [Browse the AI labs](https://github.com/DineshRocky07/ai-engineering-labs).
+
+**[Main project · VOID AI Assistant](https://github.com/DineshRocky07/void-ai-assistant)** · In progress<br>
 Local chat runs on Ollama. I’m building model routing, browser automation with Playwright and permission checks for desktop tools.
 
 [Cursor Agent Lab](https://github.com/DineshRocky07/cursor-agent-lab/blob/main/LEARNING.md) explores browser automation with a practice form.
 
 <details>
-<summary><strong>AI engineering roadmap · 1 in progress and 9 planned</strong></summary>
+<summary><strong>AI engineering roadmap · Labs 02–11</strong></summary>
 
 | Project | Skill to practice | How I’ll test it |
 | --- | --- | --- |
-| [VOID AI Assistant](https://github.com/DineshRocky07/void-ai-assistant) · In progress | LangChain and tool calling | Check whether each request reaches the right tool. |
+| [Multi-tool AI Assistant](https://github.com/DineshRocky07/ai-engineering-labs/tree/main/02-multi-tool) · Completed | LangChain and tool calling | Check whether each request reaches the right tool. |
 | Stateful AI Assistant | LangGraph and memory | Resume a conversation after a restart. |
 | Self-correcting Research Agent | ReAct and reflection | Catch a claim its source fails to support. |
 | Document Intelligence Bot | RAG, embeddings and vector search | Trace an answer to the correct PDF page. |
