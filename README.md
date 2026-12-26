@@ -1,6 +1,6 @@
 <img width="100%" src="art/orbit.gif" alt="Dinesh T · Rocky · Applied AI and Python automation · Chennai, India">
 
-<p align="center"><a href="https://www.linkedin.com/in/dineshofficial07/"><strong>LinkedIn ↗</strong></a>　 · 　<a href="https://github.com/DineshRocky07?tab=repositories">Repositories</a>　 · 　<a href="https://github.com/DineshRocky07/DineshRocky07/blob/main/AI_PROJECTS_AND_ROLES.md#project-index">Project roadmap</a>　 · 　<a href="https://github.com/DineshRocky07/affiliate-automation-public/blob/main/VERIFICATION.md">Test report</a></p>
+<p align="center"><a href="https://dineshrocky07.github.io/"><strong>Portfolio &amp; live demos ↗</strong></a>　 · 　<a href="https://www.linkedin.com/in/dineshofficial07/"><strong>LinkedIn ↗</strong></a>　 · 　<a href="https://github.com/DineshRocky07?tab=repositories">Repositories</a>　 · 　<a href="https://github.com/DineshRocky07/DineshRocky07/blob/main/AI_PROJECTS_AND_ROLES.md#project-index">Project roadmap</a>　 · 　<a href="https://github.com/DineshRocky07/affiliate-automation-public/blob/main/VERIFICATION.md">Test report</a></p>
 
 I’m **Dinesh**, also known as **Rocky**. I build Python tools that turn documents into structured data and help readers verify AI answers against the sources. I also train small language models from scratch.
 
